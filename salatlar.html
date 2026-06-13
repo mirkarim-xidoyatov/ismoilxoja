@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5 - dars (6 - modul)</title>
+  <!-- Google Fonts -->
+ <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> 
+
+  href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap"
+  rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./src/output.css">
+  
+</head>
+<body class="bg-dark-950 text-slate-100 font-sans antialiased">
+  <header class="fixed top-0 left-0 right-0 z-10 bg-slate-900/80 backdrop-blur-md border-b border-slate-700">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a class="block font-sans font-bold text-lg" href="">
+    "Dasturxon" Milliy Taomlari
+        </a>
+        <!-- Navbar -->
+        <nav>
+          <ul class="hidden sm:flex items-center gap-1">
+            <li>
+              <a class="px-3 py-2 rounded-md text-sm font-medium text-slate-400 hover:text-white hover:bg-slate-800 transition-colors" href="./boshsahifa.html">
+                Bosh sahifa
+              </a>
+            </li>
+            <li>
+              <a class="px-3 py-2 rounded-md text-sm font-medium text-slate-400 hover:text-white hover:bg-slate-800 transition-colors" href="./ovqatlar.html">
+               Ovqatlar
+              </a>
+            </li>
+            <li>
+              <a class="px-3 py-2 rounded-md text-sm font-medium text-slate-400 hover:text-white hover:bg-slate-800 transition-colors" href="./salatlar.html">
+                suvlar
+              </a>
+            </li>
+            <li>
+              <a class="px-3 py-2 rounded-md text-sm font-medium text-slate-400 hover:text-white hover:bg-slate-800 transition-colors" href="./suvlar.html">
+              salatlar
+              </a>
+            </li>
+          </ul>
+        </nav>
+        
+        <div class="hidden sm:block">
+          <a href="#" class="px-4 py-2 rounded-lg bg-brand-500 hover:bg-brand-600 text-white text-sm font-semibold transition-colors">
+          Ko`rish →
+          </a>
+        </div>
+        
+        <button class="sm:hidden p-2 rounded-md text-slate-400 hover:text-white hover:bg-slate-800 transition-colors" id="burger-btn" aria-label="Menyu" aria-expanded="false">
+          <!-- Burger icon — JS orqali o'zgaradi -->
+          <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+        
+      </div>
+    </div>
+    
+    <div class="hidden sm:hidden border-t border-slate-800 bg-slate-950" id="mobile-menu">
+      <nav class="max-w-7xl mx-auto px-4 py-3 flex flex-col gap-1">
+        <a href="#" class="px-3 py-2.5 rounded-md text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">Bosh sahifa</a>
+        <a href="#" class="px-3 py-2.5 rounded-md text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">Darslar</a>
+        <a href="#" class="px-3 py-2.5 rounded-md text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">Loyihalar</a>
+        <a href="#" class="px-3 py-2.5 rounded-md text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">Blog</a>
+        <div class="pt-2 pb-1">
+          <a href="#" class="block text-center px-4 py-2.5 rounded-lg bg-brand-500 hover:bg-brand-600 text-white text-sm font-semibold transition-colors">
+           Ko`rish →
+          </a>
+        </div>
+      </nav>
+    </div>
+    
+  </header>
+  
+  <main>
+    
+    <section class="relative py-24 sm:py-36 lg:py-44 overflow-hidden">
+        
+      <div class="absolute inset-0 -z-10">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-72 h-72 bg-slate-500 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 right-0 w-72 h-72 bg-slate-500 rounded-full blur-3xl"></div>
+      </div>
+      
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Badge -->
+        <div class="flex justify-center mb-6">
+          <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-brand-500/30 bg-brand-500/10 text-brand-400 text-xs font-semibold tracking-wide uppercase">
+            <span class="w-1.5 h-1.5 rounded-full bg-brand-400 animate-pulse"></span>
+         ^ Bizdagi narsalar →
+          </span>
+        </div>
+        
+        <!-- Sarlavha — 📌 DARS: text-3xl → sm:text-5xl → lg:text-7xl -->
+        <h1 class="text-center text-3xl sm:text-5xl lg:text-7xl font-extrabold leading-tight tracking-tight mb-6">
+          <span class="text-gray-700">Bizni</span><br />
+          <span class="text-gray-700">Ovqatlarimiz</span>
+          <span class="text-gray-700"> Mazali  </span>
+        </h1>
+        
+        <!-- Tavsif — 📌 DARS: max-w + mx-auto + text-base/lg -->
+        <p class="text-center text-slate-400 text-base sm:text-lg lg:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+          Bizning ilovam orqali mazali taomlar buyurtma berishingiz mumkin
+        </p>
+        
+        <!-- CTA tugmalar — 📌 DARS: flex-col → sm:flex-row -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+          <a href="#"
+          class="w-full sm:w-auto text-center px-6 py-3 rounded-xl bg-gray-500 hover:bg-gray-950 text-white font-semibold transition-all hover:scale-105 active:scale-95 shadow-lg shadow-brand-500/25">
+          Kuzatuvni boshlash →
+        </a>
+        <a href="#"
+        class="w-full sm:w-auto text-center px-6 py-3 rounded-xl border border-slate-700 hover:border-gray-950 text-slate-300 hover:text-gray-950 font-semibold transition-colors">
+       Ovqatlarni ko`rish →
+      </a>
+    </div>
+    <section class="relative py-24 sm:py-36 lg:py-44 overflow-hidden">
+  
+    </div>
+     </div>  <div class="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
+      <div class="text-center p-6 rounded-2xl bg-slate-900 border border-slate-800">
+        <img src="./image copy 15.png" alt="">
+        <div class="font-mono text-3xl font-bold text-brand-400 mb-1">Choy</div>
+        <div class="text-sm text-slate-400 font-medium">Bu juda zo`r ichimlik</div>
+      </div>
+      <div class="text-center p-6 rounded-2xl bg-slate-900 border border-slate-800">
+        <img src="./image copy 16.png" class="w-[999px]" alt="">
+        <div class="font-mono text-3xl font-bold text-brand-400 mb-1">Ayron</div>
+        <div class="text-sm text-slate-400 font-medium">Bu juda zo`r ichimlik</div>
+      </div>
+      <div class="text-center p-6 rounded-2xl bg-slate-900 border border-slate-800">
+        <img src="./image copy 17.png" class="w-[1000]" alt="">
+        <div class="font-mono text-3xl font-bold text-brand-400 mb-1">Kampot</div>
+        <div class="text-sm text-slate-400 font-medium">Bu juda zo`r ichimlik</div>
+      </div>
+        </div>  <div class="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
+      <div class="text-center p-6 rounded-2xl bg-slate-900 border border-slate-800">
+        <img src="./image copy 18.png" alt="">
+        <div class="font-mono text-3xl font-bold text-brand-400 mb-1">Cola</div>
+        <div class="text-sm text-slate-400 font-medium">Bu juda zo`r ichimlik</div>
+      </div>
+      <div class="text-center p-6 rounded-2xl bg-slate-900 border border-slate-800">
+        <img src="./image copy 19.png" class="w-[999px]" alt="">
+        <div class="font-mono text-3xl font-bold text-brand-400 mb-1">Fanta</div>
+        <div class="text-sm text-slate-400 font-medium">Bu juda zo`r ichimlik</div>
+      </div>
+      <div class="text-center p-6 rounded-2xl bg-slate-900 border border-slate-800">
+        <img src="./image copy 20.png" class="w-[1000]" alt="">
+        <div class="font-mono text-3xl font-bold text-brand-400 mb-1">Sprite</div>
+        <div class="text-sm text-slate-400 font-medium">Bu juda zo`r ichimlik</div>
+      </div>
+    </div>
+  </section>
+<main>
+
+<footer class="bg-slate-900 border-t border-slate-800 pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-8">
+        
+        <div class="space-y-4">
+          <a href="#" class="text-2xl font-bold text-blue-600 hover:text-blue-400 transition-colors uppercase tracking-widest">
+            Dasturxon milliy taomlari
+          </a>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            O‘zbekistonada yagona bolgan ovqat sayti
+          </p>
+        </div>
+        
+        <div class="md:ml-auto">
+          <h3 class="text-white font-semibold mb-4 uppercase tracking-wider text-sm">Bo'limlar</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="" class="text-slate-400 hover:text-blue-500 transition-colors">O'zbekistonda </a></li>
+            <li><a href="" class="text-slate-400 hover:text-blue-500 transition-colors">yagona</a></li>
+            <li><a href="" class="text-slate-400 hover:text-blue-500 transition-colors">dasturxon</a></li>
+            <li><a href="" class="text-blue-500 transition-colors">taomlari</a></li>
+          </ul>
+        </div>
+        
+
+      </div>
+      
+      <div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+        <p>&copy; Bu bizni saytda ovqatlar kop</p>
+        <div class="flex gap-6">
+          <a href="#" class="hover:underline">Maxfiylik siyosati</a>
+          <a href="#" class="hover:underline">Foydalanish shartlari</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+<script src="./main.js"></script>
+</body>
+</html>
+      
+    
+
+      <!-- Effect -->
